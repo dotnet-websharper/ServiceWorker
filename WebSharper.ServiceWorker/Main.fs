@@ -298,7 +298,7 @@ module Definition =
                 "requireInteraction", T<bool>
                 "silent", T<bool>
                 "tag", T<string>
-                "timestamp", T<int>
+                "timestamp", T<float>
                 "vibrate", !| T<int>
             ]
         }
